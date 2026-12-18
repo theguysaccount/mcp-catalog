@@ -3,7 +3,7 @@
   "name": "io.github.theguysaccount/geminilaunch",
   "title": "GeminiLaunch — Free AI Website Hosting",
   "description": "Publish HTML, React & ZIP sites to live HTTPS via MCP. Free: 3 sites, 20 publishes/day, free SSL.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://www.geminilaunch.com/mcp",
   "icons": [
     {

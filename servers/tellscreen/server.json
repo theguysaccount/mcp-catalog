@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theguysaccount/tellscreen",
-  "title": "Tellscreen",
-  "description": "Read screen recording links: summaries, transcripts, suggested changes and frame images.",
-  "version": "1.0.0",
-  "websiteUrl": "https://tellscreen.com",
+  "title": "Tellscreen MCP for screen recordings and change lists",
+  "description": "Start recordings and get change lists free. Import external videos by link with Pro.",
+  "version": "1.1.0",
+  "websiteUrl": "https://tellscreen.com/agent-access",
   "repository": {
     "url": "https://github.com/theguysaccount/mcp-catalog",
     "source": "github",

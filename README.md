@@ -4,7 +4,7 @@ Official connection metadata for our hosted products. Each server directory incl
 
 | Product | MCP endpoint | Guide | Glama |
 |---|---|---|---|
-| [Tellscreen](https://tellscreen.com) | `https://tellscreen.com/mcp` | [Connect](https://tellscreen.com/ai) | [![Glama](https://glama.ai/mcp/connectors/com.tellscreen/tellscreen/badges/score.svg)](https://glama.ai/mcp/connectors/com.tellscreen/tellscreen) |
+| [Tellscreen](https://tellscreen.com) | `https://tellscreen.com/mcp` | [Connect](https://tellscreen.com/agent-access) | [![Glama](https://glama.ai/mcp/connectors/com.tellscreen/tellscreen/badges/score.svg)](https://glama.ai/mcp/connectors/com.tellscreen/tellscreen) |
 | [Syncbook](https://syncbook.org) | `https://syncbook.org/mcp/public` | [Connect](https://syncbook.org/agents) | [![Glama](https://glama.ai/mcp/connectors/io.github.theguysaccount/syncbook/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.theguysaccount/syncbook) |
 | [MyLastWill](https://mylastwill.org) | `https://mylastwill.org/mcp` | [Connect](https://mylastwill.org/agents/) | [![Glama](https://glama.ai/mcp/connectors/org.mylastwill/mylastwill/badges/score.svg)](https://glama.ai/mcp/connectors/org.mylastwill/mylastwill) |
 | [TeamMeet](https://teammeet.ai) | `https://teammeet.ai/mcp` | [Connect](https://teammeet.ai/developers) | [![Glama](https://glama.ai/mcp/connectors/com.meetful/meetful/badges/score.svg)](https://glama.ai/mcp/connectors/com.meetful/meetful) |

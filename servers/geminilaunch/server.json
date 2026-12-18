@@ -1,10 +1,22 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theguysaccount/geminilaunch",
-  "title": "GeminiLaunch",
-  "description": "Connect a GeminiLaunch account to agents using its authenticated product MCP tools.",
-  "version": "1.0.0",
-  "websiteUrl": "https://www.geminilaunch.com",
+  "title": "GeminiLaunch — Free AI Website Hosting",
+  "description": "Publish HTML, React & ZIP sites to live HTTPS via MCP. Free: 3 sites, 20 publishes/day, free SSL.",
+  "version": "1.1.0",
+  "websiteUrl": "https://www.geminilaunch.com/mcp",
+  "icons": [
+    {
+      "src": "https://www.geminilaunch.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://www.geminilaunch.com/logo-icon-96.png",
+      "mimeType": "image/png",
+      "sizes": ["96x96"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/theguysaccount/mcp-catalog",
     "source": "github",

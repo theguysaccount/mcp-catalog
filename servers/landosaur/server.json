@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.theguysaccount/landosaur",
-  "title": "Landosaur",
-  "description": "Search observed public land listings and compare source-linked prices, evidence and freshness.",
-  "version": "1.0.0",
-  "websiteUrl": "https://landosaur.com",
+  "title": "Landosaur MCP · Land search, parcel checks and shared drafts",
+  "description": "Search land, check parcels and draft listings for free. Optional parcel report for $20 once.",
+  "version": "1.16.0",
+  "websiteUrl": "https://landosaur.com/data/#developer-tools",
   "repository": {
     "url": "https://github.com/theguysaccount/mcp-catalog",
     "source": "github",
@@ -13,7 +13,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://landosaur.com/mcp"
+      "url": "https://landosaur.com/api/mcp/"
     }
   ]
 }

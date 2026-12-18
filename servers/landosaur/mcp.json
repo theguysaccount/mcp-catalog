@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "landosaur": {
-      "type": "http",
-      "url": "https://landosaur.com/mcp"
+      "type": "streamable-http",
+      "url": "https://landosaur.com/api/mcp/"
     }
   }
 }
